@@ -37,6 +37,7 @@
 
 <div>
 <h2>🏅 Certifications</h2>
+  ISTQB Certified Tester Foundation Level (CTFL) v4.0 · ISTQB · 2026.12<br/>
   데이터 분석 준전문가 (ADsP) · 한국데이터산업진흥원 · 2026.11<br/>
 </div>
 <br/><br/><br/>
